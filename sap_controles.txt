@@ -1,0 +1,124 @@
+/app/con[0]/ses[0]/wnd[0] | GuiMainWindow | wnd[0] | SAP Easy Access  -  Menu usuário p/ HENRY MATHEUS LIMA BARROS
+  /app/con[0]/ses[0]/wnd[0]/mbar | GuiMenubar | mbar | 
+    /app/con[0]/ses[0]/wnd[0]/mbar/menu[0] | GuiMenu | Menu | Menu
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[0]/menu[0] | GuiMenu | Menu do usuário | Menu do usuário
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[0]/menu[1] | GuiMenu | Menu SAP | Menu SAP
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[0]/menu[2] | GuiMenu | menu[2] | 
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[0]/menu[3] | GuiMenu | Business Workplace | Business Workplace
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[0]/menu[4] | GuiMenu | menu[4] | 
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[0]/menu[5] | GuiMenu | Renovar | Renovar
+    /app/con[0]/ses[0]/wnd[0]/mbar/menu[1] | GuiMenu | Processar | Processar
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[1]/menu[0] | GuiMenu | Executar | Executar
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[1]/menu[1] | GuiMenu | Executar em nova janela | Executar em nova janela
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[1]/menu[2] | GuiMenu | menu[2] | 
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[1]/menu[3] | GuiMenu | Criar ligação no desktop | Criar ligação no desktop
+    /app/con[0]/ses[0]/wnd[0]/mbar/menu[2] | GuiMenu | Favoritos | Favoritos
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[2]/menu[0] | GuiMenu | Inserir | Inserir
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[2]/menu[1] | GuiMenu | Modificar | Modificar
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[2]/menu[2] | GuiMenu | Deslocar | Deslocar
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[2]/menu[2]/menu[0] | GuiMenu | Para cima | Para cima
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[2]/menu[2]/menu[1] | GuiMenu | Para baixo | Para baixo
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[2]/menu[3] | GuiMenu | menu[3] | 
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[2]/menu[4] | GuiMenu | Eliminar | Eliminar
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[2]/menu[5] | GuiMenu | menu[5] | 
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[2]/menu[6] | GuiMenu | Inserir pasta | Inserir pasta
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[2]/menu[7] | GuiMenu | Inserir transação | Inserir transação
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[2]/menu[8] | GuiMenu | Inserir outros objetos | Inserir outros objetos
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[2]/menu[9] | GuiMenu | menu[9] | 
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[2]/menu[10] | GuiMenu | Download em PC | Download em PC
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[2]/menu[11] | GuiMenu | Upload do PC | Upload do PC
+    /app/con[0]/ses[0]/wnd[0]/mbar/menu[3] | GuiMenu | Suplementos | Suplementos
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[3]/menu[0] | GuiMenu | Exibir documentação | Exibir documentação
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[3]/menu[1] | GuiMenu | Detalhes técnicos | Detalhes técnicos
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[3]/menu[2] | GuiMenu | menu[2] | 
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[3]/menu[3] | GuiMenu | Configurações | Configurações
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[3]/menu[4] | GuiMenu | Determinar transação de execução | Determinar transação de execução
+    /app/con[0]/ses[0]/wnd[0]/mbar/menu[4] | GuiMenu | Sistema | Sistema
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[0] | GuiMenu | Janela GUI nova | Janela GUI nova
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[1] | GuiMenu | Fechar janela GUI | Fechar janela GUI
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[2] | GuiMenu | Especificações do usuário | Especificações do usuário
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[2]/menu[0] | GuiMenu | Manter dados | Manter dados
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[2]/menu[1] | GuiMenu | Definir dados | Definir dados
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[2]/menu[2] | GuiMenu | Eliminar dados | Eliminar dados
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[2]/menu[3] | GuiMenu | Dados próprios | Dados próprios
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[2]/menu[4] | GuiMenu | Ampliar favoritos | Ampliar favoritos
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3] | GuiMenu | Serviços | Serviços
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[0] | GuiMenu | Reporting | Reporting
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[1] | GuiMenu | QuickViewer | QuickViewer
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[2] | GuiMenu | Controle de saída | Controle de saída
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[3] | GuiMenu | Atualização de tabela | Atualização de tabela
+          /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[3]/menu[0] | GuiMenu | Atualização ampliada de tabelas | Atualização ampliada de tabelas
+          /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[3]/menu[1] | GuiMenu | Atualização do cluster de visões | Atualização do cluster de visões
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[4] | GuiMenu | Batch input | Batch input
+          /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[4]/menu[0] | GuiMenu | Pastas | Pastas
+          /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[4]/menu[1] | GuiMenu | Logs | Logs
+          /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[4]/menu[2] | GuiMenu | Recorder | Recorder
+          /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[4]/menu[3] | GuiMenu | menu[3] | 
+          /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[4]/menu[4] | GuiMenu | Reiniciar transação | Reiniciar transação
+          /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[4]/menu[5] | GuiMenu | Eliminar transação | Eliminar transação
+          /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[4]/menu[6] | GuiMenu | Transação seguinte | Transação seguinte
+          /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[4]/menu[7] | GuiMenu | menu[7] | 
+          /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[4]/menu[8] | GuiMenu | Processamento visível | Processamento visível
+          /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[4]/menu[9] | GuiMenu | Exibir somente erros | Exibir somente erros
+          /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[4]/menu[10] | GuiMenu | Modo especialista ON | Modo especialista ON
+          /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[4]/menu[11] | GuiMenu | Modo especial.OFF | Modo especial.OFF
+          /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[4]/menu[12] | GuiMenu | menu[12] | 
+          /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[4]/menu[13] | GuiMenu | Cancelar | Cancelar
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[5] | GuiMenu | Entr.ráp. | Entr.ráp.
+          /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[5]/menu[0] | GuiMenu | Recorder | Recorder
+          /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[5]/menu[1] | GuiMenu | menu[1] | 
+          /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[5]/menu[2] | GuiMenu | Processamento visível | Processamento visível
+          /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[5]/menu[3] | GuiMenu | Exibir somente erros | Exibir somente erros
+          /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[5]/menu[4] | GuiMenu | menu[4] | 
+          /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[5]/menu[5] | GuiMenu | Cancelar | Cancelar
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[6] | GuiMenu | Direct input | Direct input
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[7] | GuiMenu | Jobs | Jobs
+          /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[7]/menu[0] | GuiMenu | Definição do job | Definição do job
+          /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[7]/menu[1] | GuiMenu | Síntese de jobs | Síntese de jobs
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[8] | GuiMenu | Fila | Fila
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[3]/menu[9] | GuiMenu | SAP Service | SAP Service
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[4] | GuiMenu | Utilitários | Utilitários
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[4]/menu[0] | GuiMenu | Depuração tela | Depuração tela
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[4]/menu[1] | GuiMenu | Depuração ABAP | Depuração ABAP
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[4]/menu[2] | GuiMenu | Depuração sistema | Depuração sistema
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[4]/menu[3] | GuiMenu | Consumo de recursos | Consumo de recursos
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[4]/menu[4] | GuiMenu | Fila automática processamento síncrono | Fila automática processamento síncrono
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[4]/menu[5] | GuiMenu | Rastreamento de performance | Rastreamento de performance
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[4]/menu[6] | GuiMenu | Trace contexto | Trace contexto
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[4]/menu[7] | GuiMenu | Análise de tempo de execução | Análise de tempo de execução
+          /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[4]/menu[7]/menu[0] | GuiMenu | Executar | Executar
+          /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[4]/menu[7]/menu[1] | GuiMenu | Ativar | Ativar
+          /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[4]/menu[7]/menu[2] | GuiMenu | Desativar | Desativar
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[4]/menu[8] | GuiMenu | Exib.verif.autoriz. | Exib.verif.autoriz.
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[4]/menu[9] | GuiMenu | Análise da memória | Análise da memória
+          /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[4]/menu[9]/menu[0] | GuiMenu | Gerar instantâneo da memória | Gerar instantâneo da memória
+          /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[4]/menu[9]/menu[1] | GuiMenu | Comparar instantâneos da memória | Comparar instantâneos da memória
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[5] | GuiMenu | Lista | Lista
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[5]/menu[0] | GuiMenu | Imprimir | Imprimir
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[5]/menu[1] | GuiMenu | Procurar por... | Procurar por...
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[5]/menu[2] | GuiMenu | Gravar | Gravar
+          /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[5]/menu[2]/menu[0] | GuiMenu | Arquivo SAPoffice | Arquivo SAPoffice
+          /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[5]/menu[2]/menu[1] | GuiMenu | File local | File local
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[5]/menu[3] | GuiMenu | Enviar | Enviar
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[5]/menu[4] | GuiMenu | Título da lista | Título da lista
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[6] | GuiMenu | Serviços para objeto | Serviços para objeto
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[7] | GuiMenu | Meus objetos | Meus objetos
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[7]/menu[0] | GuiMenu | Histórico de objetos | Histórico de objetos
+        /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[7]/menu[1] | GuiMenu | Processar objetos | Processar objetos
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[8] | GuiMenu | Ordens spool próprias | Ordens spool próprias
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[9] | GuiMenu | Jobs próprios | Jobs próprios
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[10] | GuiMenu | Mensagem breve | Mensagem breve
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[11] | GuiMenu | Status... | Status...
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[4]/menu[12] | GuiMenu | Efetuar logoff | Efetuar logoff
+    /app/con[0]/ses[0]/wnd[0]/mbar/menu[5] | GuiMenu | Ajuda | Ajuda
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[5]/menu[0] | GuiMenu | Ajuda para aplicação | Ajuda para aplicação
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[5]/menu[1] | GuiMenu | Biblioteca SAP | Biblioteca SAP
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[5]/menu[2] | GuiMenu | Glossário | Glossário
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[5]/menu[3] | GuiMenu | Infos de release | Infos de release
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[5]/menu[4] | GuiMenu | menu[4] | 
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[5]/menu[5] | GuiMenu | SAP Service Marketplace | SAP Service Marketplace
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[5]/menu[6] | GuiMenu | Entrar mensagem do Service Desk | Entrar mensagem do Service Desk
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[5]/menu[7] | GuiMenu | menu[7] | 
+      /app/con[0]/ses[0]/wnd[0]/mbar/menu[5]/menu[8] | GuiMenu | Configurações... | Configurações...
+  /app/con[0]/ses[0]/wnd[0]/tbar[0] | GuiToolbar | tbar[0] | 
+    /app/con[0]/ses[0]/wnd[0]/tbar[0]/btn[0] | GuiButton | btn[0] | 
