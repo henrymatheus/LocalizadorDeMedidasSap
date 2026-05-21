@@ -1,0 +1,8 @@
+/app/con[0]/ses[0]/wnd[0]/usr | GuiUserArea | usr | 
+  /app/con[0]/ses[0]/wnd[0]/usr/cntlIMAGE_CONTAINER | GuiCustomControl | IMAGE_CONTAINER | 
+    /app/con[0]/ses[0]/wnd[0]/usr/cntlIMAGE_CONTAINER/shellcont | GuiContainerShell | shellcont | SAPGUI.CONTAINERCTRL.1
+      /app/con[0]/ses[0]/wnd[0]/usr/cntlIMAGE_CONTAINER/shellcont/shell | GuiSplitterShell | shell | SAPGUI.SplitterCtrl.1
+        /app/con[0]/ses[0]/wnd[0]/usr/cntlIMAGE_CONTAINER/shellcont/shell/shellcont[0] | GuiContainerShell | shellcont[0] | SAPGUI.CONTAINERCTRL.1
+          /app/con[0]/ses[0]/wnd[0]/usr/cntlIMAGE_CONTAINER/shellcont/shell/shellcont[0]/shell | GuiShell | shell | SAP.TableTreeControl.1
+        /app/con[0]/ses[0]/wnd[0]/usr/cntlIMAGE_CONTAINER/shellcont/shell/shellcont[1] | GuiContainerShell | shellcont[1] | SAPGUI.CONTAINERCTRL.1
+          /app/con[0]/ses[0]/wnd[0]/usr/cntlIMAGE_CONTAINER/shellcont/shell/shellcont[1]/shell | GuiShell | shell | SAPGUI.ImageCtrl.1

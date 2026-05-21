@@ -1,0 +1,69 @@
+/app/con[0]/ses[0]/wnd[0]/usr | GuiUserArea | usr | 
+  /app/con[0]/ses[0]/wnd[0]/usr/subSCREEN_1:SAPLIQS0:1060 | GuiSimpleContainer | SCREEN_1:SAPLIQS0:1060 | 
+    /app/con[0]/ses[0]/wnd[0]/usr/subSCREEN_1:SAPLIQS0:1060/lblVIQMEL-QMNUM | GuiLabel | VIQMEL-QMNUM | Nota
+    /app/con[0]/ses[0]/wnd[0]/usr/subSCREEN_1:SAPLIQS0:1060/txtVIQMEL-QMNUM | GuiTextField | VIQMEL-QMNUM | 1126723559
+    /app/con[0]/ses[0]/wnd[0]/usr/subSCREEN_1:SAPLIQS0:1060/ctxtVIQMEL-QMART | GuiCTextField | VIQMEL-QMART | TP
+    /app/con[0]/ses[0]/wnd[0]/usr/subSCREEN_1:SAPLIQS0:1060/txtVIQMEL-QMTXT | GuiTextField | VIQMEL-QMTXT | Troca de Padrão
+    /app/con[0]/ses[0]/wnd[0]/usr/subSCREEN_1:SAPLIQS0:1060/btnQMICON-LTMELD | GuiButton | QMICON-LTMELD | 
+    /app/con[0]/ses[0]/wnd[0]/usr/subSCREEN_1:SAPLIQS0:1060/lblRIWO00-STTXT | GuiLabel | RIWO00-STTXT | Status da nota
+    /app/con[0]/ses[0]/wnd[0]/usr/subSCREEN_1:SAPLIQS0:1060/txtRIWO00-STTXT | GuiTextField | RIWO00-STTXT | MEAB MSPN
+    /app/con[0]/ses[0]/wnd[0]/usr/subSCREEN_1:SAPLIQS0:1060/txtRIWO00-ASTXT | GuiTextField | RIWO00-ASTXT | ATIV
+  /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10 | GuiTabStrip | TAB_GROUP_10 | 
+    /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01 | GuiTab | 10\TAB01 |  Dados Gerais
+      /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235 | GuiScrollContainer | SUB_GROUP_10:SAPLIQS0:7235 | 
+        /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212 | GuiSimpleContainer | CUSTOM_SCREEN:SAPLIQS0:7212 | 
+          /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_1:SAPLIQS0:7710 | GuiSimpleContainer | SUBSCREEN_1:SAPLIQS0:7710 | 
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_1:SAPLIQS0:7710/box%#AUTOTEXT001 | GuiBox | %#AUTOTEXT001 | Situação
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_1:SAPLIQS0:7710/txtRIWO00-SAWORTPK | GuiTextField | RIWO00-SAWORTPK | Codificação
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_1:SAPLIQS0:7710/ctxtVIQMEL-QMGRP | GuiCTextField | VIQMEL-QMGRP | TROCPABT
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_1:SAPLIQS0:7710/ctxtVIQMEL-QMCOD | GuiCTextField | VIQMEL-QMCOD | TPCA
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_1:SAPLIQS0:7710/txtRQM00-TXTQM | GuiTextField | RQM00-TXTQM | Troca de Padrão com Acréscimo de Carga
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_1:SAPLIQS0:7710/btnQMQM_LTCODE | GuiButton | QMQM_LTCODE | 
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_1:SAPLIQS0:7710/lblRIWO00-HEADKTXT | GuiLabel | RIWO00-HEADKTXT | Descrição
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_1:SAPLIQS0:7710/txtRIWO00-HEADKTXT | GuiTextField | RIWO00-HEADKTXT | Troca de Padrão
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_1:SAPLIQS0:7710/lblLANGTXT_NAME | GuiLabel | LANGTXT_NAME | Txt.descr.situação
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_1:SAPLIQS0:7710/tblSAPLIQS0TEXT | GuiTableControl | SAPLIQS0TEXT | 
+              /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_1:SAPLIQS0:7710/tblSAPLIQS0TEXT/txtLTXTTAB2-TLINE[0,0] | GuiTextField | LTXTTAB2-TLINE | CLIENTE SOLICITA TROCA DE PADRÃO COM AUMENTO DE CARGA DE BIFÁSICO PARA
+              /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_1:SAPLIQS0:7710/tblSAPLIQS0TEXT/txtLTXTTAB2-TLINE[0,1] | GuiTextField | LTXTTAB2-TLINE | TRIFÁSICO COM O DISJUNTOR DE 200A. CIENTE DO PRAZO PARA ESTUD
+              /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_1:SAPLIQS0:7710/tblSAPLIQS0TEXT/txtLTXTTAB2-TLINE[0,2] | GuiTextField | LTXTTAB2-TLINE | O E CASO NECESSÁRIO OBRA.
+              /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_1:SAPLIQS0:7710/tblSAPLIQS0TEXT/txtLTXTTAB2-TLINE[0,3] | GuiTextField | LTXTTAB2-TLINE | 
+          /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_2:SAPLIQS0:7322 | GuiSimpleContainer | SUBSCREEN_2:SAPLIQS0:7322 | 
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_2:SAPLIQS0:7322/boxTEXT1 | GuiBox | TEXT1 | Objeto de referência
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_2:SAPLIQS0:7322/subOBJEKT:SAPLIWO1:0310 | GuiSimpleContainer | OBJEKT:SAPLIWO1:0310 | 
+              /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_2:SAPLIQS0:7322/subOBJEKT:SAPLIWO1:0310/lblRIWO1-TPLNR | GuiLabel | RIWO1-TPLNR | Loc.instalação
+              /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_2:SAPLIQS0:7322/subOBJEKT:SAPLIWO1:0310/ctxtRIWO1-TPLNR | GuiCTextField | RIWO1-TPLNR | 4004184535
+              /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_2:SAPLIQS0:7322/subOBJEKT:SAPLIWO1:0310/txtRIWO1-PLTXT | GuiTextField | RIWO1-PLTXT | 
+              /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_2:SAPLIQS0:7322/subOBJEKT:SAPLIWO1:0310/btnPRED | GuiButton | PRED | 
+              /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_2:SAPLIQS0:7322/subOBJEKT:SAPLIWO1:0310/btnHILT | GuiButton | HILT | 
+          /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_3:SAPLIQS0:7520 | GuiSimpleContainer | SUBSCREEN_3:SAPLIQS0:7520 | 
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_3:SAPLIQS0:7520/boxTEXT3 | GuiBox | TEXT3 | Execução
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_3:SAPLIQS0:7520/lblVIQMEL-PRIOK | GuiLabel | VIQMEL-PRIOK | Prioridade
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_3:SAPLIQS0:7520/cmbVIQMEL-PRIOK | GuiComboBox | VIQMEL-PRIOK | Nomal                                                                                                                                                                                                                                                          
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_3:SAPLIQS0:7520/lblVIQMEL-AUSWK | GuiLabel | VIQMEL-AUSWK | Conseq.
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_3:SAPLIQS0:7520/ctxtVIQMEL-AUSWK | GuiCTextField | VIQMEL-AUSWK | 
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_3:SAPLIQS0:7520/chkVIQMEL-MSAUS | GuiCheckBox | VIQMEL-MSAUS | Parada
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_3:SAPLIQS0:7520/txtRIWO00-EAUSZT | GuiTextField | RIWO00-EAUSZT | 0,00
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_3:SAPLIQS0:7520/ctxtVIQMEL-MAUEH | GuiCTextField | VIQMEL-MAUEH | H
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_3:SAPLIQS0:7520/lblVIQMEL-STRMN | GuiLabel | VIQMEL-STRMN | Início desejado
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_3:SAPLIQS0:7520/ctxtVIQMEL-STRMN | GuiCTextField | VIQMEL-STRMN | 12.12.2025
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_3:SAPLIQS0:7520/ctxtVIQMEL-STRUR | GuiCTextField | VIQMEL-STRUR | 00:00:01
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_3:SAPLIQS0:7520/lblVIQMEL-LTRMN | GuiLabel | VIQMEL-LTRMN | Concl.desejada
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_3:SAPLIQS0:7520/ctxtVIQMEL-LTRMN | GuiCTextField | VIQMEL-LTRMN | 09.02.2026
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_3:SAPLIQS0:7520/ctxtVIQMEL-LTRUR | GuiCTextField | VIQMEL-LTRUR | 23:59:59
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_3:SAPLIQS0:7520/lblVIQMEL-AUSVN | GuiLabel | VIQMEL-AUSVN | InícioAvar
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_3:SAPLIQS0:7520/ctxtVIQMEL-AUSVN | GuiCTextField | VIQMEL-AUSVN | 29.10.2025
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_3:SAPLIQS0:7520/ctxtVIQMEL-AUZTV | GuiCTextField | VIQMEL-AUZTV | 16:44:17
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_3:SAPLIQS0:7520/lblVIQMEL-AUSBS | GuiLabel | VIQMEL-AUSBS | Fim avaria
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_3:SAPLIQS0:7520/ctxtVIQMEL-AUSBS | GuiCTextField | VIQMEL-AUSBS | 
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_3:SAPLIQS0:7520/ctxtVIQMEL-AUZTB | GuiCTextField | VIQMEL-AUZTB | 00:00:00
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_3:SAPLIQS0:7520/lblRIWO00-GEWRK | GuiLabel | RIWO00-GEWRK | CenTrab respon.
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_3:SAPLIQS0:7520/ctxtRIWO00-GEWRK | GuiCTextField | RIWO00-GEWRK | EXPRBOOE
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_3:SAPLIQS0:7520/lblSEPARATOR1 | GuiLabel | SEPARATOR1 | /
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_3:SAPLIQS0:7520/ctxtRIWO00-SWERK | GuiCTextField | RIWO00-SWERK | CP01
+            /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB01/ssubSUB_GROUP_10:SAPLIQS0:7235/subCUSTOM_SCREEN:SAPLIQS0:7212/subSUBSCREEN_3:SAPLIQS0:7520/txtRIWO00-KTEXT | GuiTextField | RIWO00-KTEXT | EXP-BO-Oeste
+    /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB02 | GuiTab | 10\TAB02 |  Informações Gerais
+    /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB03 | GuiTab | 10\TAB03 |  Dados de Campo
+    /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB09 | GuiTab | 10\TAB09 |  Dados de Campo 2
+    /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB11 | GuiTab | 10\TAB11 |  Medidas
+    /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB17 | GuiTab | 10\TAB17 |  Obras
+    /app/con[0]/ses[0]/wnd[0]/usr/tabsTAB_GROUP_10/tabp10\TAB20 | GuiTab | 10\TAB20 |  Alt. Contratual

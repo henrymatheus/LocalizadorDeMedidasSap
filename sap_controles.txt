@@ -122,3 +122,40 @@
       /app/con[0]/ses[0]/wnd[0]/mbar/menu[5]/menu[8] | GuiMenu | Configurações... | Configurações...
   /app/con[0]/ses[0]/wnd[0]/tbar[0] | GuiToolbar | tbar[0] | 
     /app/con[0]/ses[0]/wnd[0]/tbar[0]/btn[0] | GuiButton | btn[0] | 
+    /app/con[0]/ses[0]/wnd[0]/tbar[0]/btn[423] | GuiButton | btn[423] | 
+    /app/con[0]/ses[0]/wnd[0]/tbar[0]/btn[11] | GuiButton | btn[11] | 
+    /app/con[0]/ses[0]/wnd[0]/tbar[0]/btn[3] | GuiButton | btn[3] | 
+    /app/con[0]/ses[0]/wnd[0]/tbar[0]/btn[15] | GuiButton | btn[15] | 
+    /app/con[0]/ses[0]/wnd[0]/tbar[0]/btn[12] | GuiButton | btn[12] | 
+    /app/con[0]/ses[0]/wnd[0]/tbar[0]/btn[86] | GuiButton | btn[86] | 
+    /app/con[0]/ses[0]/wnd[0]/tbar[0]/btn[71] | GuiButton | btn[71] | 
+    /app/con[0]/ses[0]/wnd[0]/tbar[0]/btn[84] | GuiButton | btn[84] | 
+    /app/con[0]/ses[0]/wnd[0]/tbar[0]/btn[80] | GuiButton | btn[80] | 
+    /app/con[0]/ses[0]/wnd[0]/tbar[0]/btn[81] | GuiButton | btn[81] | 
+    /app/con[0]/ses[0]/wnd[0]/tbar[0]/btn[82] | GuiButton | btn[82] | 
+    /app/con[0]/ses[0]/wnd[0]/tbar[0]/btn[83] | GuiButton | btn[83] | 
+    /app/con[0]/ses[0]/wnd[0]/tbar[0]/btn[419] | GuiButton | btn[419] | 
+    /app/con[0]/ses[0]/wnd[0]/tbar[0]/btn[418] | GuiButton | btn[418] | 
+    /app/con[0]/ses[0]/wnd[0]/tbar[0]/btn[1] | GuiButton | btn[1] | 
+    /app/con[0]/ses[0]/wnd[0]/tbar[0]/btn[446] | GuiButton | btn[446] | 
+    /app/con[0]/ses[0]/wnd[0]/tbar[0]/okcd | GuiOkCodeField | okcd | 
+  /app/con[0]/ses[0]/wnd[0]/titl | GuiTitlebar | titl | SAP Easy Access  -  Menu usuário p/ HENRY MATHEUS LIMA BARROS
+  /app/con[0]/ses[0]/wnd[0]/tbar[1] | GuiToolbar | tbar[1] | 
+    /app/con[0]/ses[0]/wnd[0]/tbar[1]/btn[34] | GuiButton | btn[34] | 
+    /app/con[0]/ses[0]/wnd[0]/tbar[1]/btn[35] | GuiButton | btn[35] | 
+    /app/con[0]/ses[0]/wnd[0]/tbar[1]/btn[36] | GuiButton | btn[36] | 
+    /app/con[0]/ses[0]/wnd[0]/tbar[1]/btn[42] | GuiButton | btn[42] | 
+    /app/con[0]/ses[0]/wnd[0]/tbar[1]/btn[14] | GuiButton | btn[14] | 
+    /app/con[0]/ses[0]/wnd[0]/tbar[1]/btn[39] | GuiButton | btn[39] | 
+    /app/con[0]/ses[0]/wnd[0]/tbar[1]/btn[38] | GuiButton | btn[38] | 
+    /app/con[0]/ses[0]/wnd[0]/tbar[1]/btn[37] | GuiButton | btn[37] | 
+  /app/con[0]/ses[0]/wnd[0]/usr | GuiUserArea | usr | 
+    /app/con[0]/ses[0]/wnd[0]/usr/cntlIMAGE_CONTAINER | GuiCustomControl | IMAGE_CONTAINER | 
+      /app/con[0]/ses[0]/wnd[0]/usr/cntlIMAGE_CONTAINER/shellcont | GuiContainerShell | shellcont | SAPGUI.CONTAINERCTRL.1
+        /app/con[0]/ses[0]/wnd[0]/usr/cntlIMAGE_CONTAINER/shellcont/shell | GuiSplitterShell | shell | SAPGUI.SplitterCtrl.1
+          /app/con[0]/ses[0]/wnd[0]/usr/cntlIMAGE_CONTAINER/shellcont/shell/shellcont[0] | GuiContainerShell | shellcont[0] | SAPGUI.CONTAINERCTRL.1
+            /app/con[0]/ses[0]/wnd[0]/usr/cntlIMAGE_CONTAINER/shellcont/shell/shellcont[0]/shell | GuiShell | shell | SAP.TableTreeControl.1
+          /app/con[0]/ses[0]/wnd[0]/usr/cntlIMAGE_CONTAINER/shellcont/shell/shellcont[1] | GuiContainerShell | shellcont[1] | SAPGUI.CONTAINERCTRL.1
+            /app/con[0]/ses[0]/wnd[0]/usr/cntlIMAGE_CONTAINER/shellcont/shell/shellcont[1]/shell | GuiShell | shell | SAPGUI.ImageCtrl.1
+  /app/con[0]/ses[0]/wnd[0]/sbar | GuiStatusbar | sbar | 
+    /app/con[0]/ses[0]/wnd[0]/sbar/pane[0] | GuiStatusPane | pane[0] | 

@@ -15,7 +15,14 @@ APP_DIR = Path(__file__).resolve().parent
 
 
 def format_error(error):
+    if isinstance(error, RuntimeError):
+        return str(error)
+
     if isinstance(error, pywintypes.com_error):
+        code = error.args[0] if error.args else None
+        if code in (-2147023170, -2147023174, -2147417848):
+            return "Conexao com o SAP foi perdida. Abra o SAP novamente e rode de novo."
+
         details = error.args[2] if len(error.args) > 2 else None
         source = details[1] if details and len(details) > 1 else "SAP"
         message = details[2] if details and len(details) > 2 else str(error)
@@ -28,8 +35,10 @@ class SapNotesApp:
     def __init__(self, root):
         self.root = root
         self.root.title("Leitor de Notas SAP")
-        self.root.geometry("1120x720")
-        self.root.minsize(980, 620)
+        self.root.geometry("800x720")
+        self.root.minsize(800, 720)
+        self.root.maxsize(800, 720)
+        self.root.resizable(False, False)
 
         self.queue = queue.Queue()
         self.stop_requested = threading.Event()
@@ -37,8 +46,6 @@ class SapNotesApp:
         self.results = []
 
         self.transaction_var = StringVar(value=DEFAULT_TRANSACTION)
-        self.note_field_var = StringVar()
-        self.description_field_var = StringVar()
         self.status_var = StringVar(value="Pronto")
 
         self.setup_style()
@@ -51,20 +58,20 @@ class SapNotesApp:
 
         self.root.configure(bg="#eef2f6")
         style.configure(".", font=("Segoe UI", 10), background="#eef2f6", foreground="#18212f")
-        style.configure("Title.TLabel", font=("Segoe UI Semibold", 20), background="#eef2f6")
+        style.configure("Title.TLabel", font=("Segoe UI Semibold", 18), background="#eef2f6")
         style.configure("Hint.TLabel", foreground="#657184", background="#eef2f6")
         style.configure("Panel.TFrame", background="#ffffff", relief="flat")
         style.configure("Toolbar.TFrame", background="#eef2f6")
-        style.configure("TButton", padding=(14, 8), font=("Segoe UI Semibold", 10))
+        style.configure("TButton", padding=(10, 7), font=("Segoe UI Semibold", 9))
         style.configure("Accent.TButton", background="#2563eb", foreground="#ffffff")
         style.map("Accent.TButton", background=[("active", "#1d4ed8"), ("disabled", "#9ca3af")])
         style.configure("Danger.TButton", background="#dc2626", foreground="#ffffff")
         style.map("Danger.TButton", background=[("active", "#b91c1c"), ("disabled", "#9ca3af")])
-        style.configure("Treeview", rowheight=30, fieldbackground="#ffffff", background="#ffffff")
-        style.configure("Treeview.Heading", font=("Segoe UI Semibold", 10))
+        style.configure("Treeview", rowheight=28, fieldbackground="#ffffff", background="#ffffff")
+        style.configure("Treeview.Heading", font=("Segoe UI Semibold", 9))
 
     def build_ui(self):
-        header = ttk.Frame(self.root, style="Toolbar.TFrame", padding=(24, 22, 24, 10))
+        header = ttk.Frame(self.root, style="Toolbar.TFrame", padding=(20, 18, 20, 8))
         header.pack(fill=X)
 
         ttk.Label(header, text="Leitor de Notas SAP", style="Title.TLabel").pack(anchor="w")
@@ -74,11 +81,12 @@ class SapNotesApp:
             style="Hint.TLabel",
         ).pack(anchor="w", pady=(4, 0))
 
-        content = ttk.Frame(self.root, padding=(24, 10, 24, 18), style="Toolbar.TFrame")
+        content = ttk.Frame(self.root, padding=(16, 8, 16, 16), style="Toolbar.TFrame")
         content.pack(fill=BOTH, expand=True)
 
-        left = ttk.Frame(content, style="Panel.TFrame", padding=18)
+        left = ttk.Frame(content, style="Panel.TFrame", padding=14, width=310)
         left.pack(side=LEFT, fill=Y)
+        left.pack_propagate(False)
 
         ttk.Label(left, text="Notas", background="#ffffff", font=("Segoe UI Semibold", 12)).pack(anchor="w")
         ttk.Label(
@@ -86,13 +94,13 @@ class SapNotesApp:
             text="Uma por linha, ou separadas por espaço, vírgula ou ponto e vírgula.",
             background="#ffffff",
             foreground="#657184",
-            wraplength=320,
+            wraplength=270,
         ).pack(anchor="w", pady=(2, 10))
 
         self.notes_text = Text(
             left,
-            width=38,
-            height=18,
+            width=30,
+            height=17,
             font=("Cascadia Mono", 10),
             relief="flat",
             borderwidth=1,
@@ -105,49 +113,62 @@ class SapNotesApp:
         self.notes_text.pack(fill=Y, expand=True)
 
         config = ttk.Frame(left, style="Panel.TFrame")
-        config.pack(fill=X, pady=(16, 0))
+        config.pack(fill=X, pady=(14, 0))
 
-        self.add_entry(config, "Transação", self.transaction_var)
-        self.add_entry(config, "ID do campo Nota", self.note_field_var)
-        self.add_entry(config, "ID manual do texto (opcional)", self.description_field_var)
+        self.add_readonly_value(config, "Transação", self.transaction_var)
 
-        right = ttk.Frame(content, style="Panel.TFrame", padding=18)
-        right.pack(side=RIGHT, fill=BOTH, expand=True, padx=(18, 0))
+        right = ttk.Frame(content, style="Panel.TFrame", padding=14)
+        right.pack(side=RIGHT, fill=BOTH, expand=True, padx=(12, 0))
 
         actions = ttk.Frame(right, style="Panel.TFrame")
         actions.pack(fill=X)
 
-        ttk.Label(actions, textvariable=self.status_var, background="#ffffff", foreground="#334155").pack(
-            side=LEFT
-        )
+        ttk.Label(actions, textvariable=self.status_var, background="#ffffff", foreground="#334155").pack(anchor="w")
+
+        buttons = ttk.Frame(actions, style="Panel.TFrame")
+        buttons.pack(fill=X, pady=(8, 0))
         self.stop_button = ttk.Button(
-            actions,
+            buttons,
             text="Parar",
             style="Danger.TButton",
             command=self.request_stop,
             state=DISABLED,
         )
         self.stop_button.pack(side=RIGHT, padx=(8, 0))
-        self.run_button = ttk.Button(actions, text="Rodar notas", style="Accent.TButton", command=self.start_run)
+        self.run_button = ttk.Button(buttons, text="Rodar notas", style="Accent.TButton", command=self.start_run)
         self.run_button.pack(side=RIGHT, padx=(8, 0))
-        ttk.Button(actions, text="Listar IDs da tela", command=self.dump_screen_ids).pack(side=RIGHT)
-        ttk.Button(actions, text="Exportar CSV", command=self.export_csv).pack(side=RIGHT, padx=(0, 8))
+        ttk.Button(buttons, text="Listar IDs", command=self.dump_screen_ids).pack(side=RIGHT)
+        ttk.Button(buttons, text="Exportar", command=self.export_csv).pack(side=RIGHT, padx=(0, 8))
 
-        columns = ("nota", "status", "descricao")
+        columns = ("nota", "status", "descricao_situacao", "texto_medida")
         self.table = ttk.Treeview(right, columns=columns, show="headings", selectmode="browse")
         self.table.heading("nota", text="Nota")
         self.table.heading("status", text="Status")
-        self.table.heading("descricao", text="Txt.descr.situação")
-        self.table.column("nota", width=140, anchor="w", stretch=False)
-        self.table.column("status", width=130, anchor="w", stretch=False)
-        self.table.column("descricao", width=620, anchor="w")
-        self.table.pack(fill=BOTH, expand=True, pady=(14, 0))
+        self.table.heading("descricao_situacao", text="Txt.descr.situação")
+        self.table.heading("texto_medida", text="Texto descritivo medida")
+        self.table.column("nota", width=82, anchor="w", stretch=False)
+        self.table.column("status", width=64, anchor="w", stretch=False)
+        self.table.column("descricao_situacao", width=130, anchor="w", stretch=True)
+        self.table.column("texto_medida", width=150, anchor="w", stretch=True)
+        self.table.pack(fill=BOTH, expand=True, pady=(12, 0))
 
     def add_entry(self, parent, label, variable):
         ttk.Label(parent, text=label, background="#ffffff", foreground="#475569").pack(anchor="w", pady=(10, 3))
         entry = ttk.Entry(parent, textvariable=variable)
         entry.pack(fill=X)
         return entry
+
+    def add_readonly_value(self, parent, label, variable):
+        ttk.Label(parent, text=label, background="#ffffff", foreground="#475569").pack(anchor="w", pady=(10, 3))
+        ttk.Label(
+            parent,
+            textvariable=variable,
+            background="#f8fafc",
+            foreground="#18212f",
+            padding=(8, 5),
+            relief="solid",
+            borderwidth=1,
+        ).pack(fill=X)
 
     def parse_notes(self):
         raw = self.notes_text.get("1.0", END)
@@ -181,16 +202,18 @@ class SapNotesApp:
 
                 self.queue.put(("status", f"Rodando {index} de {total}: {note}"))
                 try:
-                    description = process_note(
+                    situation_description, measure_text = process_note(
                         session=session,
                         note=note,
                         transaction=self.transaction_var.get().strip(),
-                        note_field_id=self.note_field_var.get().strip(),
-                        description_id=self.description_field_var.get().strip(),
                     )
-                    self.queue.put(("result", note, "OK", description))
+                    self.queue.put(("result", note, "OK", situation_description, measure_text))
                 except Exception as error:
-                    self.queue.put(("result", note, "Erro", format_error(error)))
+                    error_message = format_error(error)
+                    self.queue.put(("result", note, "Erro", "", error_message))
+                    if "SAP foi perdida" in error_message or "conectar ao SAP GUI" in error_message:
+                        self.stop_requested.set()
+                        break
 
             final_status = "Execução interrompida." if self.stop_requested.is_set() else "Execução finalizada."
             self.queue.put(("done", final_status))
@@ -210,9 +233,16 @@ class SapNotesApp:
                 if event_type == "status":
                     self.status_var.set(event[1])
                 elif event_type == "result":
-                    _, note, status, description = event
-                    self.results.append({"nota": note, "status": status, "descricao": description})
-                    self.table.insert("", END, values=(note, status, description))
+                    _, note, status, situation_description, measure_text = event
+                    self.results.append(
+                        {
+                            "nota": note,
+                            "status": status,
+                            "descricao_situacao": situation_description,
+                            "texto_medida": measure_text,
+                        }
+                    )
+                    self.table.insert("", END, values=(note, status, situation_description, measure_text))
                 elif event_type == "done":
                     self.status_var.set(event[1])
                     self.set_running(False)
@@ -251,7 +281,11 @@ class SapNotesApp:
             return
 
         with open(file_path, "w", newline="", encoding="utf-8-sig") as csv_file:
-            writer = csv.DictWriter(csv_file, fieldnames=["nota", "status", "descricao"], delimiter=";")
+            writer = csv.DictWriter(
+                csv_file,
+                fieldnames=["nota", "status", "descricao_situacao", "texto_medida"],
+                delimiter=";",
+            )
             writer.writeheader()
             writer.writerows(self.results)
 
